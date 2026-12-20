@@ -1,0 +1,17 @@
+# Terraform: el estado puede tener secretos en texto plano
+*.tfstate
+*.tfstate.*
+.terraform/
+*.tfvars
+!*.tfvars.example
+crash.log
+override.tf
+*_override.tf
+.terraformrc
+terraform.rc
+
+# Credenciales
+.env
+*.pem
+*.key
+*.pfx
