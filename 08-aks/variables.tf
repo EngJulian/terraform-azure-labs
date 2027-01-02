@@ -6,5 +6,5 @@ variable "ubicacion" {
 variable "tamano_vm" {
   type        = string
   description = "Tamaño de la VM de los nodos"
-  default     = "Standard_D2s_v4"  
+  default     = "Standard_D2s_v4"
 }
